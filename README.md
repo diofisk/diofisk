@@ -49,7 +49,7 @@ Not public yet. Each one comes out when it's ready.
 
 Turns your notes, slides and past papers (or a GitHub repository, or a few links) into one web page to learn an exam from. It finds out how the exam is set first, then builds a **mock exam as long as the real one**, timed and marked on its real scale (out of 30 in Italy, the grades of the UK and the US), a spaced-review drill where **every wrong option is explained**, lessons and a cheat sheet. Retakes bring the questions you've seen least. Every quote is looked up in your files, word for word, before a question is kept.
 
-Made in the language you sit the exam in, from 18 built in. While it works you can throw **Nodo**, its neuron mascot, around the window.
+Made in the language you sit the exam in, from 18 built in. While it works you can throw **Nodo**, its atom mascot, around the window; it grows an electron for what it gathers.
 
 Site: examdesigner.app, coming soon.
 
